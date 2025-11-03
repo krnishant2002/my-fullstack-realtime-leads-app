@@ -1,0 +1,204 @@
+/* 🌟 Admin Dashboard Layout */
+.admin-dashboard {
+  background: #f8fafc;
+  min-height: 100vh;
+  padding: 100px 50px 40px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #1e293b;
+  overflow: hidden;
+}
+
+/* 🌟 Header Section */
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.dashboard-header h2 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #0f172a;
+  letter-spacing: 0.3px;
+}
+
+/* 🌟 Report Buttons */
+.report-buttons {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.report-buttons .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-size: 15.5px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  border: none;
+  cursor: pointer;
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #28a745, #4caf50);
+  color: #fff;
+}
+
+.btn-success:hover {
+  background: linear-gradient(135deg, #34d058, #218838);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(40, 167, 69, 0.4);
+}
+
+.btn-danger {
+  background: linear-gradient(135deg, #dc3545, #e63946);
+  color: #fff;
+}
+
+.btn-danger:hover {
+  background: linear-gradient(135deg, #ff4b5c, #b02a37);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(220, 53, 69, 0.4);
+}
+
+/* 🌟 Card Box */
+.card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+  padding: 30px;
+  transition: all 0.3s ease;
+  height: 72vh; /* 👈 Fixed height for scroll */
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+/* 🌟 Card Title */
+.card h3 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 18px;
+  color: #1e293b;
+}
+
+/* 🌟 Table Wrapper (scroll inside card only) */
+.table-container {
+  flex: 1;
+  overflow-y: auto;
+  margin-top: 10px;
+  scrollbar-width: thin;
+  scrollbar-color: #94a3b8 #f1f5f9;
+}
+
+.table-container::-webkit-scrollbar {
+  width: 8px;
+}
+
+.table-container::-webkit-scrollbar-thumb {
+  background-color: #94a3b8;
+  border-radius: 8px;
+}
+
+.table-container::-webkit-scrollbar-track {
+  background-color: #f1f5f9;
+}
+
+/* 🌟 Table Styling */
+.lead-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 1rem; /* 👈 Increased font size */
+}
+
+.lead-table th {
+  background-color: #1e293b;
+  color: white;
+  padding: 14px 12px; /* 👈 More padding for spacing */
+  font-weight: 600;
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  font-size: 1rem;
+}
+
+.lead-table td {
+  padding: 12px 14px; /* 👈 increased padding */
+  border-bottom: 1px solid #e2e8f0;
+  vertical-align: top;
+  font-size: 1rem;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+.lead-table tr:hover {
+  background-color: #f8fafc;
+  transition: background 0.2s ease;
+}
+
+/* 🌟 Source Tag */
+.source-tag {
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: #fff;
+  text-transform: capitalize;
+  font-weight: 500;
+  font-size: 0.9rem;
+  width: fit-content;
+}
+
+.source-tag.facebook {
+  background: #1877f2;
+}
+
+.source-tag.website {
+  background: #10b981;
+}
+
+/* 🌟 Empty State */
+.no-data {
+  text-align: center;
+  color: #64748b;
+  padding: 20px;
+  font-style: italic;
+  font-size: 1rem;
+}
+
+/* 🌟 Responsive Design */
+@media (max-width: 768px) {
+  .admin-dashboard {
+    padding: 80px 15px;
+  }
+
+  .dashboard-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .report-buttons {
+    justify-content: flex-start;
+  }
+
+  .card {
+    padding: 18px;
+    height: 60vh;
+  }
+
+  .lead-table th,
+  .lead-table td {
+    font-size: 0.9rem;
+    padding: 8px;
+  }
+}

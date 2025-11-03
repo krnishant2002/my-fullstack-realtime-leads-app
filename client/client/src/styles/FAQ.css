@@ -1,0 +1,133 @@
+/* .faq-section {
+  max-width: 800px;
+  margin: 60px auto;
+  text-align: center;
+  padding: 20px;
+}
+
+.faq-section h2 {
+  color: #007bff;
+  margin-bottom: 25px;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.faq-item {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #eee;
+  transition: 0.3s;
+}
+
+.faq-item:hover {
+  background: #eef7ff;
+}
+
+.faq-item h4 {
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.faq-item p {
+  color: #555;
+  font-size: 0.95rem;
+} */
+
+
+/* 🌙 BASE SECTION */
+.faq-section {
+  background: linear-gradient(180deg, #f8f9fb 0%, #ffffff 100%);
+  padding: 80px 20px;
+  font-family: "Poppins", sans-serif;
+  color: #222;
+}
+
+.faq-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* 💡 TITLE */
+.faq-title {
+  font-size: 2rem;
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: #111;
+}
+
+/* 📋 FAQ LIST */
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* 🧩 SINGLE ITEM */
+.faq-item {
+  background: #fff;
+  border-radius: 14px;
+  padding: 20px 25px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-left: 4px solid transparent;
+}
+
+.faq-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+  border-left: 4px solid #007bff;
+}
+
+/* ❓ QUESTION */
+.faq-question {
+  font-weight: 600;
+  font-size: 1.05rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #222;
+}
+
+/* ➕ ICON */
+.faq-icon {
+  font-size: 1.3rem;
+  color: #007bff;
+  transition: transform 0.3s ease;
+}
+
+.faq-item.active .faq-icon {
+  transform: rotate(180deg);
+}
+
+/* 💬 ANSWER */
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: all 0.4s ease;
+  line-height: 1.6;
+  color: #555;
+  margin-top: 10px;
+}
+
+.faq-item.active .faq-answer {
+  max-height: 500px;
+  opacity: 1;
+}
+
+/* 📱 RESPONSIVE */
+@media (max-width: 768px) {
+  .faq-title {
+    font-size: 1.6rem;
+  }
+  .faq-item {
+    padding: 18px;
+  }
+}

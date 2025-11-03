@@ -1,0 +1,140 @@
+/* .footer {
+  background: #007bff;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 60px;
+}
+
+.footer-links {
+  margin-top: 8px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.footer-links a {
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #ffe600;
+} */
+
+
+/* 🌙 FOOTER BASE */
+.footer {
+  background: #0a0a0a;
+  color: #f2f2f2;
+  padding: 60px 20px 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+/* 📦 MAIN FOOTER LAYOUT */
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+/* 🚀 BRAND SECTION */
+.footer-brand h2 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  color: #00aaff;
+}
+
+.footer-brand p {
+  max-width: 320px;
+  line-height: 1.6;
+  font-size: 0.95rem;
+  color: #bbb;
+}
+
+/* 🔗 LINKS SECTION */
+.footer-links h4 {
+  margin-bottom: 15px;
+  color: #fff;
+  font-size: 1.1rem;
+}
+
+.footer-links ul {
+  list-style: none;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: #bbb;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #00aaff;
+}
+
+/* 📞 CONTACT SECTION */
+.footer-contact h4 {
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+  color: #fff;
+}
+
+.footer-contact p {
+  font-size: 0.95rem;
+  color: #bbb;
+  margin-bottom: 8px;
+}
+
+/* 🌐 SOCIAL ICONS */
+.social-icons {
+  margin-top: 15px;
+}
+
+.social-icons a {
+  display: inline-block;
+  color: #bbb;
+  margin-right: 12px;
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #00aaff;
+  transform: translateY(-3px);
+}
+
+/* 📄 BOTTOM BAR */
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin-top: 40px;
+  padding-top: 15px;
+  color: #888;
+  font-size: 0.9rem;
+}
+
+/* 📱 RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+  .footer-links,
+  .footer-contact {
+    margin-top: 20px;
+  }
+  .social-icons a {
+    margin-right: 8px;
+  }
+}

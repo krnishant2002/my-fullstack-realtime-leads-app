@@ -1,0 +1,154 @@
+/* 🌟 Navbar Styling */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1e293b;
+  color: white;
+  padding: 12px 30px;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-left .logo {
+  font-size: 1.6rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.navbar-center ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-center ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar-center ul li a:hover {
+  color: #38bdf8;
+}
+
+.logout-btn {
+  background: #ef4444;
+  border: none;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  background: #dc2626;
+}
+
+/* 🌟 Dashboard Container */
+.dashboard-container {
+  padding: 100px 40px 40px;
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+.dashboard-container h2 {
+  font-size: 2rem;
+  color: #1e293b;
+  margin-bottom: 20px;
+}
+
+.dashboard-box {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}
+
+
+
+/* 🔔 Bell Container */
+.bell-container {
+  position: relative;
+  font-size: 22px;
+  cursor: pointer;
+  color: #ffd369;
+  margin-right: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.bell-container:hover {
+  transform: scale(1.2);
+  color: #fff6a2;
+}
+
+/* 🔢 Count Badge */
+.count {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background: #ff4757;
+  color: white;
+  border-radius: 50%;
+  padding: 2px 6px;
+  font-size: 11px;
+  font-weight: bold;
+  box-shadow: 0 0 6px rgba(255, 71, 87, 0.8);
+}
+
+/* 🧭 Bell Animation when new lead comes */
+.bell-container.shake {
+  animation: shake 0.6s ease-in-out;
+}
+
+@keyframes shake {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(15deg); }
+  50% { transform: rotate(-15deg); }
+  75% { transform: rotate(10deg); }
+}
+
+/* 💬 Lead Popup */
+.lead-popup {
+  position: absolute;
+  top: 40px;
+  right: 5px;
+  background: #1e1e2f;
+
+    right: 173px;
+  color: #fff;
+  border-radius: 10px;
+  padding: 12px 16px;
+  min-width: 220px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  font-size: 14px;
+  z-index: 100;
+  animation: fadeSlideIn 0.4s ease;
+  border: 1px solid #2f2f4f;
+}
+
+.lead-popup strong {
+  color: #00ffb3;
+  font-size: 15px;
+}
+
+@keyframes fadeSlideIn {
+  0% {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

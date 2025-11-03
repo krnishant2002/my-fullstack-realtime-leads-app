@@ -1,0 +1,184 @@
+/* .form-container {
+  background: #fff;
+  max-width: 450px;
+  margin: 50px auto;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.form-container h2 {
+  color: #007bff;
+  margin-bottom: 10px;
+}
+
+.form-subtitle {
+  color: #555;
+  margin-bottom: 25px;
+  font-size: 0.95rem;
+}
+
+.lead-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.lead-form input,
+.lead-form textarea {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.2s;
+  font-size: 0.95rem;
+}
+
+.lead-form input:focus,
+.lead-form textarea:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.4);
+}
+
+.lead-form textarea {
+  resize: none;
+  height: 80px;
+}
+
+.lead-form button {
+  padding: 10px 0;
+  background: linear-gradient(90deg, #007bff, #00bfff);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.lead-form button:hover {
+  background: linear-gradient(90deg, #005ce6, #0099ff);
+}
+
+.status {
+  margin-top: 15px;
+  font-weight: bold;
+} */
+
+
+/* 🌐 FORM CONTAINER */
+.form-container {
+  max-width: 720px;
+  margin: 100px auto;
+  background: #ffffff;
+  padding: 40px 45px;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  transition: all 0.3s ease;
+}
+
+.form-container:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 45px rgba(0, 0, 0, 0.1);
+}
+
+/* 🧠 HEADINGS */
+.form-container h2 {
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 8px;
+}
+
+.form-subtitle {
+  color: #555;
+  font-size: 0.95rem;
+  margin-bottom: 30px;
+}
+
+/* 📝 INPUT FORM */
+.lead-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* ✍️ INPUT STYLING */
+.lead-form input,
+.lead-form textarea {
+  padding: 14px 16px;
+  border: 1.5px solid #ddd;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.3s ease;
+  background: #f9fafb;
+  font-family: inherit;
+}
+
+.lead-form input:focus,
+.lead-form textarea:focus {
+  border-color: #007bff;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.15);
+}
+
+/* 💬 TEXTAREA */
+.lead-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* 🚀 SUBMIT BUTTON */
+.lead-form button {
+  padding: 14px 16px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #007bff, #00b4ff);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  letter-spacing: 0.5px;
+}
+
+.lead-form button:hover {
+  background: linear-gradient(135deg, #0060d4, #00a0e0);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 123, 255, 0.3);
+}
+
+/* ✅ STATUS MESSAGE */
+.status {
+  margin-top: 20px;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.status:contains("✅") {
+  color: #22bb33;
+}
+.status:contains("❌") {
+  color: #e63946;
+}
+
+/* 🌈 RESPONSIVE */
+@media (max-width: 600px) {
+  .form-container {
+    margin: 60px 20px;
+    padding: 30px 25px;
+  }
+
+  .form-container h2 {
+    font-size: 1.6rem;
+  }
+
+  .lead-form button {
+    font-size: 0.95rem;
+  }
+}
